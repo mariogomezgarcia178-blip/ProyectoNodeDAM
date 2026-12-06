@@ -13,6 +13,9 @@ app.get("/info", (req, res) => {
     "<h1>Informacion del proyecto</h1><p>Proyecto realizado por Mario Gomez, estudiante de DAM.</p>",
   );
 });
+app.get("/contacto", (req, res) => {
+  res.send("<h1>Contacto</h1><p>Gracias por visitar mi proyecto.</p>");
+});
 app.listen(puerto, () => {
   console.log("Servidor funcionando en el puerto " + puerto);
 });
