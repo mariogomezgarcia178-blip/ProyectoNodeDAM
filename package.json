@@ -1,0 +1,27 @@
+{
+  "name": "proyectonodedam",
+  "version": "1.0.0",
+  "description": "Proyecto de Node.js para DAM",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mariogomezgarcia178-blip/ProyectoNodeDAM.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mariogomezgarcia178-blip/ProyectoNodeDAM/issues"
+  },
+  "homepage": "https://github.com/mariogomezgarcia178-blip/ProyectoNodeDAM#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
