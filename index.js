@@ -4,7 +4,9 @@ const app = express();
 const puerto = 3000;
 
 app.get("/", (req, res) => {
-  res.send("Hola mundo, mi primer servidor con Express");
+  res.send(
+    "<h1>Bienvenido a mi proyecto DAM</h1><p>Mi primera aplicacion web con Node.js y Express.</p>",
+  );
 });
 
 app.listen(puerto, () => {
