@@ -8,7 +8,11 @@ app.get("/", (req, res) => {
     "<h1>Bienvenido a mi proyecto DAM</h1><p>Mi primera aplicacion web con Node.js y Express.</p>",
   );
 });
-
+app.get("/info", (req, res) => {
+  res.send(
+    "<h1>Informacion del proyecto</h1><p>Proyecto realizado por Mario Gomez, estudiante de DAM.</p>",
+  );
+});
 app.listen(puerto, () => {
   console.log("Servidor funcionando en el puerto " + puerto);
 });
