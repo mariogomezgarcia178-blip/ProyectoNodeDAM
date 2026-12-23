@@ -37,6 +37,20 @@ app.get("/usuarios", (req, res) => {
     { id: 3, nombre: "Maria", nivel: 3 },
   ]);
 });
+app.get("/niveles", (req, res) => {
+  res.json([
+    { id: 1, titulo: "SMS fraudulentos", dificultad: "Facil" },
+    { id: 2, titulo: "Correos falsos", dificultad: "Media" },
+    { id: 3, titulo: "Suplantacion de identidad", dificultad: "Dificil" },
+  ]);
+});
+app.get("/estado", (req, res) => {
+  res.json({
+    proyecto: "CyberQuest",
+    version: "1.0",
+    servidor: "Activo",
+  });
+});
 app.listen(puerto, () => {
   console.log("Servidor funcionando en el puerto " + puerto);
 });
