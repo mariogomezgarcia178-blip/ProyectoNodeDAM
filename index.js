@@ -16,6 +16,13 @@ app.get("/info", (req, res) => {
 app.get("/contacto", (req, res) => {
   res.send("<h1>Contacto</h1><p>Gracias por visitar mi proyecto.</p>");
 });
+app.get("/estafas", (req, res) => {
+  res.json([
+    "SMS bancario falso",
+    "Phishing por correo electrónico",
+    "Premios fraudulentos",
+  ]);
+});
 app.listen(puerto, () => {
   console.log("Servidor funcionando en el puerto " + puerto);
 });
