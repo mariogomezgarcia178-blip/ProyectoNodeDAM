@@ -23,6 +23,20 @@ app.get("/estafas", (req, res) => {
     "Premios fraudulentos",
   ]);
 });
+app.get("/consejos", (req, res) => {
+  res.json([
+    "No compartas tus contraseñas",
+    "No abras enlaces sospechosos",
+    "Comprueba quién envía los mensajes",
+  ]);
+});
+app.get("/usuarios", (req, res) => {
+  res.json([
+    { id: 1, nombre: "Ana", nivel: 1 },
+    { id: 2, nombre: "Pedro", nivel: 2 },
+    { id: 3, nombre: "Maria", nivel: 3 },
+  ]);
+});
 app.listen(puerto, () => {
   console.log("Servidor funcionando en el puerto " + puerto);
 });
